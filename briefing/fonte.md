@@ -65,4 +65,14 @@ TODO:
 - Ano de graduação / instituição / pós-graduações
 - Formas de pagamento
 - Nome da marca (Clínicas LK x Espaço Laura), domínio, e-mail
-- Depoimentos reais (Google/Instagram) ou link de avaliações do Google
+- Confirmar com a cliente o uso dos depoimentos no site (nomes abreviados)
+
+## Depoimentos reais (posts "O que nossos pacientes disseram", publicados pela própria clínica)
+- Diovana Danieli: 24/02/2024 e 26/10/2023 (toxina)
+- Margarete C. Locks: 12/12/2023 (otomodelação)
+- Natalia Steinfels: 26/10/2023
+- Kali: 02/01/2024
+- Erenita Weber: 26/10/2023
+- Fernando Luiz: 26/10/2024
+- Não usados: Alexandre (20/12/2023, "Casei... graças a vocês", soa como promessa) e Bruna Marx (13/06/2021, marca antiga)
+- No site: nome + inicial do sobrenome; texto levemente encurtado, sem mudar o sentido

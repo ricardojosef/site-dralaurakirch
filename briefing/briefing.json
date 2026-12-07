@@ -243,8 +243,33 @@
     "destaque": "pacientes",
     "itens": [
       {
+        "nome": "Diovana D.",
+        "texto": "Já fiz botox com muitas pessoas, mas depois que conheci a Dra. Laura, não troco por ninguém! Ela soube analisar os traços fortes que tenho em função da academia e suavizou minhas linhas de expressão. Amei! Parabéns e muito obrigada pelo trabalho!",
+        "fonte": "Instagram"
+      },
+      {
+        "nome": "Margarete C. L.",
+        "texto": "Sem palavras para descrever a imensa alegria de poder ter feito um penteado da maneira que eu sempre sonhei e sem precisar esconder minha orelha. Gratidão por todo o atendimento!",
+        "fonte": "Instagram"
+      },
+      {
+        "nome": "Natalia S.",
+        "texto": "Desde o atendimento via WhatsApp até na clínica, todos com excelência. Não é apenas estética, muda a vida da pessoa por completo. Estou muito feliz por tudo.",
+        "fonte": "Instagram"
+      },
+      {
+        "nome": "Kali",
+        "texto": "Estou muito satisfeita com todo o procedimento que fizemos, com a clínica em geral, atendimento. Tudo perfeito!",
+        "fonte": "Instagram"
+      },
+      {
         "nome": "Fernando Luiz",
         "texto": "Após 01 ano do procedimento me sinto até modelo com os óculos de sol, rs. Estou satisfeito e feliz! Obrigado.",
+        "fonte": "Instagram"
+      },
+      {
+        "nome": "Erenita W.",
+        "texto": "Obrigada por cuidar de mim! A Dra. Laura é maravilhosa.",
         "fonte": "Instagram"
       }
     ],
