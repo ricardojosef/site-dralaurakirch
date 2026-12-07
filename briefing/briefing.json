@@ -2,9 +2,11 @@
   "_comentario": "Fonte: briefing/fonte.md. Depois do build rode briefing/pos_build.py. Campos com TODO precisam ser confirmados com a Dra. Laura antes de publicar.",
   "profissao": "biomedica",
   "tema": "acolhedor",
-  "cores": { "accent": "#2c7f82", "accent_2": "#9a6468" },
+  "cores": {
+    "accent": "#2c7f82",
+    "accent_2": "#9a6468"
+  },
   "preloader": true,
-
   "tratamento": "Dra.",
   "nome": "Laura Kirch",
   "nome_curto": "Laura",
@@ -19,12 +21,10 @@
   "whatsapp": "5548991835469",
   "whatsapp_msg": "Olá, Dra. Laura! Vim pelo site e gostaria de agendar uma avaliação.",
   "email": "",
-
   "seo": {
     "title": "Dra. Laura Kirch | Biomédica Esteta · Clínicas LK",
     "description": "Harmonização facial, lábios, otomodelação, toxina e rejuvenescimento em Florianópolis, Imbituba e Arroio do Meio. Agende sua avaliação pelo WhatsApp."
   },
-
   "hero": {
     "titulo": "Harmonia que respeita a sua",
     "destaque": "essência",
@@ -34,27 +34,59 @@
     "imagem": "img/hero.webp",
     "imagem_mobile": "",
     "badges": [
-      { "titulo": "10 anos", "texto": "de Clínicas LK" },
-      { "titulo": "Formação internacional", "texto": "Portugal · Suíça" },
-      { "titulo": "Agenda aberta", "texto": "para novos pacientes", "ponto": true }
+      {
+        "titulo": "10 anos",
+        "texto": "de Clínicas LK"
+      },
+      {
+        "titulo": "Formação internacional",
+        "texto": "Portugal · Suíça"
+      },
+      {
+        "titulo": "Agenda aberta",
+        "texto": "para novos pacientes",
+        "ponto": true
+      }
     ]
   },
-
   "beneficios": {
     "eyebrow": "Por que comigo",
     "titulo": "Sua beleza não é um evento, é um",
     "destaque": "processo",
     "subtitulo": "Cada procedimento começa por entender você: o que te incomoda, o que você quer manter e o que faz sentido para o seu rosto.",
     "itens": [
-      { "icone": "heart", "titulo": "Avaliação sem pressa", "texto": "Conversa individual para entender suas queixas e expectativas antes de qualquer indicação." },
-      { "icone": "sparkle", "titulo": "Naturalidade em primeiro lugar", "texto": "Planejamento que considera as proporções do seu rosto e a sua identidade." },
-      { "icone": "shield", "titulo": "Informação clara", "texto": "Você sabe o que será feito, os cuidados depois e o que esperar de cada etapa." },
-      { "icone": "microscope", "titulo": "Atualização constante", "texto": "Formações internacionais em Portugal e na Suíça, e experiência também ensinando outros profissionais." },
-      { "icone": "calendar", "titulo": "Acompanhamento ao longo do ano", "texto": "Retornos programados para avaliar a evolução e ajustar o plano junto com você." },
-      { "icone": "pin", "titulo": "Perto de você", "texto": "Atendimento em Florianópolis e Imbituba, em Santa Catarina, e em Arroio do Meio, no Rio Grande do Sul." }
+      {
+        "icone": "heart",
+        "titulo": "Avaliação sem pressa",
+        "texto": "Conversa individual para entender suas queixas e expectativas antes de qualquer indicação."
+      },
+      {
+        "icone": "sparkle",
+        "titulo": "Naturalidade em primeiro lugar",
+        "texto": "Planejamento que considera as proporções do seu rosto e a sua identidade."
+      },
+      {
+        "icone": "shield",
+        "titulo": "Informação clara",
+        "texto": "Você sabe o que será feito, os cuidados depois e o que esperar de cada etapa."
+      },
+      {
+        "icone": "microscope",
+        "titulo": "Atualização constante",
+        "texto": "Formações internacionais em Portugal e na Suíça, e experiência também ensinando outros profissionais."
+      },
+      {
+        "icone": "calendar",
+        "titulo": "Acompanhamento ao longo do ano",
+        "texto": "Retornos programados para avaliar a evolução e ajustar o plano junto com você."
+      },
+      {
+        "icone": "pin",
+        "titulo": "Perto de você",
+        "texto": "Atendimento em Florianópolis e Imbituba, em Santa Catarina, e em Arroio do Meio, no Rio Grande do Sul."
+      }
     ]
   },
-
   "sobre": {
     "eyebrow": "Quem sou eu",
     "titulo": "Prazer, sou a",
@@ -68,30 +100,132 @@
     "assinatura": false,
     "cta": "Quero agendar com a Dra. Laura",
     "formacao": [
-      { "ano": "2016", "titulo": "Clínicas LK", "texto": "Início do atendimento em Florianópolis." },
-      { "ano": "2024", "titulo": "Portugal e novas unidades", "texto": "Formação Face Map no Porto, unidade em Imbituba e retomada em Arroio do Meio." },
-      { "ano": "2026", "titulo": "Suíça", "texto": "Período de formação internacional." },
-      { "ano": "Hoje", "titulo": "Atender e ensinar", "texto": "Três cidades e formação de outros profissionais." }
+      {
+        "ano": "2016",
+        "titulo": "Clínicas LK",
+        "texto": "Início do atendimento em Florianópolis."
+      },
+      {
+        "ano": "2024",
+        "titulo": "Portugal e novas unidades",
+        "texto": "Formação Face Map no Porto, unidade em Imbituba e retomada em Arroio do Meio."
+      },
+      {
+        "ano": "2026",
+        "titulo": "Suíça",
+        "texto": "Período de formação internacional."
+      },
+      {
+        "ano": "Hoje",
+        "titulo": "Atender e ensinar",
+        "texto": "Três cidades e formação de outros profissionais."
+      }
     ]
   },
-
   "tratamentos": {
     "eyebrow": "Procedimentos",
     "titulo": "Como posso",
     "destaque": "te ajudar",
     "modo": "procedimento",
     "itens": [
-      { "categoria": "Face", "titulo": "Harmonização facial", "texto": "Planejamento do rosto como um todo para equilibrar contornos e proporções, respeitando seus traços.", "tags": ["Avaliação global", "Individual", "Natural"], "imagem": "img/harmonizacao.webp", "icone": "smile" },
-      { "categoria": "Lábios", "titulo": "Preenchimento labial", "texto": "Contorno, hidratação e volume na medida do seu rosto, com planejamento antes da aplicação.", "tags": ["Contorno", "Hidratação", "Sob medida"], "imagem": "img/labios.webp", "icone": "heart" },
-      { "categoria": "Orelhas", "titulo": "Otomodelação", "texto": "Técnica não cirúrgica para orelhas de abano em adultos, crianças e bebês, indicada após avaliação.", "tags": ["Não cirúrgico", "Também em bebês", "Retorno"], "imagem": "img/otomodelacao.webp", "icone": "user" },
-      { "categoria": "Expressão", "titulo": "Toxina botulínica", "texto": "Programa com aplicações e retornos ao longo do ano, pensado como processo e não como evento.", "tags": ["Plano anual", "Retornos", "Natural"], "imagem": "img/toxina.webp", "icone": "calendar" },
-      { "categoria": "Pele", "titulo": "Rejuvenescimento", "texto": "Microtox, skinbooster e FaceUp combinados conforme a sua avaliação, para qualidade da pele e firmeza.", "tags": ["Qualidade da pele", "Firmeza", "Protocolo"], "imagem": "img/rejuvenescimento.webp", "icone": "eye" },
-      { "categoria": "Sobrancelhas", "titulo": "Natural Brow", "texto": "Técnica fio a fio para preencher falhas e desenhar sobrancelhas com aspecto natural.", "tags": ["Fio a fio", "Falhas", "Desenho"], "imagem": "img/sobrancelhas.webp", "icone": "sparkle" },
-      { "categoria": "Nariz", "titulo": "Rinomodelação", "texto": "Procedimento não cirúrgico para suavizar pequenas irregularidades do nariz, quando há indicação.", "tags": ["Não cirúrgico", "Avaliação prévia", "Retorno"], "imagem": "", "icone": "sparkle" },
-      { "categoria": "Corpo", "titulo": "Estética corporal", "texto": "Tratamentos para firmeza e contorno de áreas do corpo, com plano e acompanhamento.", "tags": ["Firmeza", "Contorno", "Acompanhamento"], "imagem": "", "icone": "activity" }
+      {
+        "categoria": "Face",
+        "titulo": "Harmonização facial",
+        "texto": "Planejamento do rosto como um todo para equilibrar contornos e proporções, respeitando seus traços.",
+        "tags": [
+          "Avaliação global",
+          "Individual",
+          "Natural"
+        ],
+        "imagem": "img/harmonizacao.webp",
+        "icone": "smile"
+      },
+      {
+        "categoria": "Lábios",
+        "titulo": "Preenchimento labial",
+        "texto": "Contorno, hidratação e volume na medida do seu rosto, com planejamento antes da aplicação.",
+        "tags": [
+          "Contorno",
+          "Hidratação",
+          "Sob medida"
+        ],
+        "imagem": "img/labios.webp",
+        "icone": "heart"
+      },
+      {
+        "categoria": "Orelhas",
+        "titulo": "Otomodelação",
+        "texto": "Técnica não cirúrgica para orelhas de abano em adultos, crianças e bebês, indicada após avaliação.",
+        "tags": [
+          "Não cirúrgico",
+          "Também em bebês",
+          "Retorno"
+        ],
+        "imagem": "img/otomodelacao.webp",
+        "icone": "user"
+      },
+      {
+        "categoria": "Expressão",
+        "titulo": "Toxina botulínica",
+        "texto": "Programa com aplicações e retornos ao longo do ano, pensado como processo e não como evento.",
+        "tags": [
+          "Plano anual",
+          "Retornos",
+          "Natural"
+        ],
+        "imagem": "img/toxina.webp",
+        "icone": "calendar"
+      },
+      {
+        "categoria": "Pele",
+        "titulo": "Rejuvenescimento",
+        "texto": "Microtox, skinbooster e FaceUp combinados conforme a sua avaliação, para qualidade da pele e firmeza.",
+        "tags": [
+          "Qualidade da pele",
+          "Firmeza",
+          "Protocolo"
+        ],
+        "imagem": "img/rejuvenescimento.webp",
+        "icone": "eye"
+      },
+      {
+        "categoria": "Sobrancelhas",
+        "titulo": "Natural Brow",
+        "texto": "Técnica fio a fio para preencher falhas e desenhar sobrancelhas com aspecto natural.",
+        "tags": [
+          "Fio a fio",
+          "Falhas",
+          "Desenho"
+        ],
+        "imagem": "img/sobrancelhas.webp",
+        "icone": "sparkle"
+      },
+      {
+        "categoria": "Nariz",
+        "titulo": "Rinomodelação",
+        "texto": "Procedimento não cirúrgico para suavizar pequenas irregularidades do nariz, quando há indicação.",
+        "tags": [
+          "Não cirúrgico",
+          "Avaliação prévia",
+          "Retorno"
+        ],
+        "imagem": "",
+        "icone": "sparkle"
+      },
+      {
+        "categoria": "Corpo",
+        "titulo": "Estética corporal",
+        "texto": "Tratamentos para firmeza e contorno de áreas do corpo, com plano e acompanhamento.",
+        "tags": [
+          "Firmeza",
+          "Contorno",
+          "Acompanhamento"
+        ],
+        "imagem": "",
+        "icone": "activity"
+      }
     ]
   },
-
   "para_quem": {
     "eyebrow": "Para quem é",
     "titulo": "Este atendimento é para",
@@ -103,38 +237,64 @@
       "Busca acompanhamento depois do procedimento, não só a aplicação"
     ]
   },
-
   "depoimentos": {
     "eyebrow": "Depoimentos",
     "titulo": "O que dizem os",
     "destaque": "pacientes",
     "itens": [
-      { "nome": "Fernando Luiz", "texto": "Após 01 ano do procedimento me sinto até modelo com os óculos de sol, rs. Estou satisfeito e feliz! Obrigado.", "fonte": "Instagram" }
-    ]
+      {
+        "nome": "Fernando Luiz",
+        "texto": "Após 01 ano do procedimento me sinto até modelo com os óculos de sol, rs. Estou satisfeito e feliz! Obrigado.",
+        "fonte": "Instagram"
+      }
+    ],
+    "link_avaliacoes": "https://www.instagram.com/dralaurakirch/"
   },
-
   "faq": {
     "eyebrow": "Dúvidas",
     "titulo": "Ficou alguma",
     "destaque": "dúvida?",
     "itens": [
-      { "p": "Como é a primeira consulta?", "r": "É uma avaliação: conversamos sobre o que te incomoda, analiso o rosto (ou a área do corpo) e explico as opções indicadas para o seu caso, com os cuidados de cada uma." },
-      { "p": "Biomédico pode fazer harmonização?", "r": "Sim. A Biomedicina Estética é uma habilitação reconhecida pelo Conselho Federal de Biomedicina, e o atendimento segue as normas do conselho regional (CRBM-5)." },
-      { "p": "A otomodelação pode ser feita em bebês?", "r": "Sim. A otomodelação também é indicada para bebês, e a avaliação define o momento e a forma de tratamento. Você pode enviar uma foto pelo WhatsApp para uma primeira orientação." },
-      { "p": "Os procedimentos doem?", "r": "A sensibilidade varia de pessoa para pessoa e de procedimento para procedimento. Usamos recursos para deixar a aplicação o mais confortável possível e explicamos tudo antes." },
-      { "p": "Quanto tempo duram os efeitos?", "r": "Depende do procedimento, do produto usado e do seu organismo. Na avaliação você recebe uma estimativa para o seu caso e o plano de manutenção." },
-      { "p": "Preciso me afastar das atividades?", "r": "Na maioria dos procedimentos você volta à rotina no mesmo dia, com alguns cuidados nas primeiras horas ou dias. As orientações são passadas por escrito." },
-      { "p": "Quais as formas de pagamento?", "r": "TODO: confirmar formas de pagamento." },
-      { "p": "Onde você atende?", "r": "Em Florianópolis e Imbituba (SC) e em Arroio do Meio (RS). Pelo WhatsApp você confere as datas disponíveis em cada cidade." }
+      {
+        "p": "Como é a primeira consulta?",
+        "r": "É uma avaliação: conversamos sobre o que te incomoda, analiso o rosto (ou a área do corpo) e explico as opções indicadas para o seu caso, com os cuidados de cada uma."
+      },
+      {
+        "p": "Biomédico pode fazer harmonização?",
+        "r": "Sim. A Biomedicina Estética é uma habilitação reconhecida pelo Conselho Federal de Biomedicina, e o atendimento segue as normas do conselho regional (CRBM-5)."
+      },
+      {
+        "p": "A otomodelação pode ser feita em bebês?",
+        "r": "Sim. A otomodelação também é indicada para bebês, e a avaliação define o momento e a forma de tratamento. Você pode enviar uma foto pelo WhatsApp para uma primeira orientação."
+      },
+      {
+        "p": "Os procedimentos doem?",
+        "r": "A sensibilidade varia de pessoa para pessoa e de procedimento para procedimento. Usamos recursos para deixar a aplicação o mais confortável possível e explicamos tudo antes."
+      },
+      {
+        "p": "Quanto tempo duram os efeitos?",
+        "r": "Depende do procedimento, do produto usado e do seu organismo. Na avaliação você recebe uma estimativa para o seu caso e o plano de manutenção."
+      },
+      {
+        "p": "Preciso me afastar das atividades?",
+        "r": "Na maioria dos procedimentos você volta à rotina no mesmo dia, com alguns cuidados nas primeiras horas ou dias. As orientações são passadas por escrito."
+      },
+      {
+        "p": "Quais as formas de pagamento?",
+        "r": "TODO: confirmar formas de pagamento."
+      },
+      {
+        "p": "Onde você atende?",
+        "r": "Em Florianópolis e Imbituba (SC) e em Arroio do Meio (RS). Pelo WhatsApp você confere as datas disponíveis em cada cidade."
+      }
     ]
   },
-
   "locais": [
     {
       "nome": "Florianópolis",
       "bairro": "consultório de Florianópolis",
       "endereco": "TODO: endereço",
-      "cidade": "Florianópolis — SC",
+      "cidade": "Florianópolis, SC",
       "horarios": "TODO: horários",
       "maps_url": "https://maps.google.com/?q=Florian%C3%B3polis+SC",
       "maps_embed": "https://www.google.com/maps?q=Florian%C3%B3polis+SC&output=embed",
@@ -144,7 +304,7 @@
       "nome": "Imbituba",
       "bairro": "consultório de Imbituba",
       "endereco": "TODO: endereço",
-      "cidade": "Imbituba — SC",
+      "cidade": "Imbituba, SC",
       "horarios": "TODO: horários",
       "maps_url": "https://maps.google.com/?q=Imbituba+SC",
       "maps_embed": "https://www.google.com/maps?q=Imbituba+SC&output=embed",
@@ -154,25 +314,43 @@
       "nome": "Arroio do Meio",
       "bairro": "atendimento de Arroio do Meio",
       "endereco": "TODO: endereço",
-      "cidade": "Arroio do Meio — RS",
+      "cidade": "Arroio do Meio, RS",
       "horarios": "TODO: datas de atendimento",
       "maps_url": "https://maps.google.com/?q=Arroio+do+Meio+RS",
       "maps_embed": "https://www.google.com/maps?q=Arroio+do+Meio+RS&output=embed",
       "imagem": ""
     }
   ],
-
   "agendamento": {
     "eyebrow": "Agendamento",
     "titulo": "Sua avaliação começa com uma",
     "destaque": "conversa",
     "subtitulo": "Preencha e continue pelo WhatsApp.",
-    "interesses": ["Avaliação geral", "Harmonização facial", "Lábios", "Otomodelação", "Otomodelação para bebê", "Toxina botulínica", "Rejuvenescimento", "Natural Brow", "Rinomodelação", "Estética corporal", "Outro"],
-    "periodos": ["Manhã", "Tarde", "Noite"],
-    "garantias": ["Resposta pelo WhatsApp", "Avaliação individual e plano explicado", "Atendimento em três cidades"],
+    "interesses": [
+      "Avaliação geral",
+      "Harmonização facial",
+      "Lábios",
+      "Otomodelação",
+      "Otomodelação para bebê",
+      "Toxina botulínica",
+      "Rejuvenescimento",
+      "Natural Brow",
+      "Rinomodelação",
+      "Estética corporal",
+      "Outro"
+    ],
+    "periodos": [
+      "Manhã",
+      "Tarde",
+      "Noite"
+    ],
+    "garantias": [
+      "Resposta pelo WhatsApp",
+      "Avaliação individual e plano explicado",
+      "Atendimento em três cidades"
+    ],
     "imagem_fundo": ""
   },
-
   "rodape": {
     "tagline": "Clínicas LK · Biomedicina estética com escuta, planejamento e naturalidade.",
     "diretor_tecnico": ""

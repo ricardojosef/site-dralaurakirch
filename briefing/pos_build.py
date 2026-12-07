@@ -28,5 +28,11 @@ for name in ("index.html", "politica-de-privacidade.html"):
         end = html.find(">", start) + 1
         html = html[:start] + ('<link rel="icon" type="image/png" href="img/favicon.png">\n'
                                '<link rel="apple-touch-icon" href="img/apple-touch-icon.png">') + html[end:]
+    html = html.replace("Ver todas as avaliações", "Ver mais depoimentos no Instagram")
+    # sem travessões (— e –) no site
+    html = html.replace('title="Mapa — ', 'title="Mapa de ')
+    html = html.replace("Política de privacidade — ", "Política de privacidade | ")
+    html = html.replace(" — ", ", ").replace(" – ", ", ").replace("—", "-").replace("–", "-")
+    assert "—" not in html and "–" not in html
     p.write_text(html, encoding="utf-8")
     print("ok", name)
